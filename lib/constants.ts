@@ -1,2 +1,1 @@
-export const DEFAULT_SUB_ID = 'cp-sdk';
-
+export const DEFAULT_SUB_ID = 'coupangsdk';

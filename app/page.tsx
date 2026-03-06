@@ -128,11 +128,11 @@ export default function Home() {
   const [recommendationImageSize, setRecommendationImageSize] =
     useState('512x512');
   const [deeplinkUrl, setDeeplinkUrl] = useState(
-    'https://www.coupang.com/vp/products/1234567890'
+    'https://www.coupang.com/vp/products/1234567890',
   );
 
   // Fixed subId for all API calls
-  const fixedSubId = 'cp-sdk';
+  const fixedSubId = 'coupangsdk';
   const [deeplinkResult, setDeeplinkResult] = useState<string | null>(null);
 
   // API Handlers (same logic as before)
